@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Abdullah Corp</string>
+    <string name="dashboard_title">Abdullah Corp</string>
+    <string name="dashboard_subtitle">عبد اللہ کارپوریشن</string>
+    <string name="total_outstanding">Total Outstanding (Khaata)</string>
+    <string name="inventory">Inventory (اسٹاک)</string>
+    <string name="orders">Order History (آرڈر کی تاریخ)</string>
+    <string name="farmers">Farmers (کسان)</string>
+    <string name="reports">Performance Insights</string>
+    <string name="support">Support</string>
+    <string name="new_invoice">New Invoice (نیا انوائس)</string>
+    <string name="add_product">Add New Product</string>
+    <string name="add_farmer">Add New Farmer</string>
+    <string name="record_payment">Record Payment</string>
+    <string name="save_invoice">Save Invoice</string>
+</resources>
